@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+h1 {
+  text-align: center;
+}
+.admin-login {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.admin-section, .user-section {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+  margin-top: 0;
+}
+input, select, button {
+  margin: 5px 10px 5px 0;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #45a049;
+}
+/* Enhanced league table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #0066cc; /* Blue header */
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #e0f7fa; /* Light cyan (light blue) */
+}
+
+tbody tr:nth-child(even) {
+  background-color: #b2dfdb; /* Slightly darker cyan (greenish) */
+}
+
+tbody tr:hover {
+  background-color: #80cbc4; /* darker green on hover */
+}
+
+/* Fixtures list styling */
+#fixturesList {
+  margin-top: 10px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.fixture-item {
+  margin-bottom: 8px;
+}
+.delete-button {
+  background-color: #e53935; /* Red for delete */
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+.delete-button:hover {
+  background-color: #c62828;
+}

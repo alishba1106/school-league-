@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Football Prediction League</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<h1>Football Prediction League</h1>
+
+<!-- Admin Login -->
+<div class="admin-login">
+  <button onclick="promptAdminPassword()">Admin Login</button>
+</div>
+
+<!-- Admin Section (hidden initially) -->
+<div class="admin-section" id="adminSection" style="display:none;">
+  <h2>Admin Panel</h2>
+  <h3>Add Fixtures (Batch)</h3>
+  <div id="batchInput"></div>
+  <button onclick="addFixtureInput()">Add Another Fixture</button>
+  <button onclick="addFixtures()">Save All Fixtures</button>
+
+  <h3>Input Results</h3>
+  <select id="fixtureSelect"></select>
+  <input type="number" id="score1" placeholder="Score Team 1" />
+  <input type="number" id="score2" placeholder="Score Team 2" />
+  <button onclick="submitResult()">Submit Result</button>
+</div>
+
+<!-- User Prediction Submission -->
+<div class="user-section">
+  <h2>Submit Your Prediction</h2>
+  <input type="text" id="username" placeholder="Your First Name" />
+  <input type="text" id="lastname" placeholder="Your Last Name" />
+  <input type="text" id="house" placeholder="Your House" />
+  <input type="text" id="form" placeholder="Your Form" />
+  <select id="fixturePrediction"></select>
+  <input type="number" id="predScore1" placeholder="Predicted Score Team 1" />
+  <input type="number" id="predScore2" placeholder="Predicted Score Team 2" />
+  <button onclick="submitPrediction()">Submit Prediction</button>
+</div>
+
+<!-- View Fixtures and Results -->
+<h2>Upcoming & Past Fixtures</h2>
+<div id="fixturesList"></div>
+
+<!-- League Table -->
+<h2>League Standings</h2>
+<table id="leagueTable">
+  <thead>
+    <tr>
+      <th>Rank</th>
+      <th>User</th>
+      <th>Last Name</th>
+      <th>House</th>
+      <th>Form</th>
+      <th>Points</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
